@@ -16,8 +16,8 @@ Once all the requirements are installed, you can clone the repository, install t
 
 To get started, simply clone the repository and install the dependencies:
 
-git clone https://github.com/username/laravel-php-sample-application.git
-cd laravel-php-sample-application
-composer install
+`git clone https://github.com/username/laravel-php-sample-application.git` <br>
+`cd laravel-php-sample-application` <br>
+`composer install`
 
 The application is now ready to run.
